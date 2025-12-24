@@ -23,7 +23,7 @@ lastname:"Mik",
 id: 3,
   };
 // 3. Add the three friends to the friends array
- people.friends("friend1", "friend2", "friend1");
+ people.friends.push(friend1, friend2, friend3);
  // 4. Output it to the console
  console.log(people);
 
